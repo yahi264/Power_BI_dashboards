@@ -1,35 +1,49 @@
-# Data Jobs Dashboard w/ Power Bi
-![Dashboard Page1](/images/project1_image1.png)
-## Introduction 
+# My Power Bi Dashboard Portfolio 
 
-This is my first dashboard using power bi, and its about using  a real-world dataset of 2024 data science job posting (including titles, salaries, and locations), this project provides a single, easy-to-use interface to explore market trends and compensation.
+Data Nerds! This repository is a collection of Power BI dashboards i've developed. It tracks my journey in using Power BI, from foundational reports to more advanced interactive analyses, all aimed at turning data into clear, actionable insights.
 
-## Skills Showcased
-- **Data Transformation with power Query :** Changing data types, and creating new columns
-- **Implicit Measures** Formulated measures to derive key insights and KPIs like `Median Yearly Salary` and `job count`
-- **Core Charts :** Utilized **Column, Bar, Line** and **Area Charts** to compare job counts and track trends over time.
-- **Geospatial Analysis :** Leveraged **Map Chars** to visualize the global distribution of jobs.
-- **Kpi Indicators & Tables** : used **Cards** to display key metrics and **Tables** to provide granular, sortable data.
-- **Dashboard Design :** Designed an intuitive and visually appealing layout, exploring both common and uncommon chart types to best tell the data story.
-- **Interactive Reporting**
-    - **Slicers :** To dynamically filter the report by Tob Title.
-    - **Buttons & Bookmarks:** To create a seamless navigation experience.
-    - **Drill-through** : To navigate from a high-level summary to a contextual, detailed view.
+# Feature Dashboards
 
-## Dashboard Overview
+Explore the dashboards below. Each has its own dedicated README with more details on the build process and specific features.
 
-### Page 1: High-level Market View
+## Data Jobs Dashboard (V1 - Comprehensive Exploration)
 
-![Dashboard Page1](/images/project1_image1.png)
+![Data Jobs DB GIF](/images/project1_image1.png) 
 
-This is your mission control for the data job market. It showcases key KPIs like total job count, median salaries, and top job titles to give you a quick understanding of what's happening in the job market at a glance
+**Key Power BI Skills Utilized:**
 
-### Page 2: Job Title Drill Through
+* 🎨 Dashboard layout & Design
+* 🔨 Power Query (ETL & Data Shaping)
+* 🔗 Basic Data Modeling (Table Relationships)
+* ➕ Implicit Measures & Standard Aggregations
+* 📊 Core Charts (Bar, Line, Area, Column)
+* 🗺️ Map Visualizations for Geospatial Data 
+* 📈 KPI Cards & Detailed Data TAbles 
+* 🔎 Interactive Slicers for filtering 
+* 📖 Buttons & Bookmarks for page Navigation
+* 🎯 Drill-Through Functionality 
 
-![Dashboard Page 2](/images/project1_image2.png)
+[**View Full project 1 Details (README)**](/Data_Jobs_v1/README.md)
 
-This the deep-dive page. From the main dashboard, you can drill through to this view to get specific details for a single job title, including salary ranges, work-from-home stats, top hiring platforms, and a global map of job locations.
+## Data Jobs Dashboard 2.0 (V2 - single-page Focus)
+![Data Jobs Dashboard 2.0](/images/project2_image1.png)
 
-## Conclusion
+**Key Power BI Skills Utilized (demonstrating progression):**
 
-This dashboard showcases how Power Bi can transform raw job posting data into a powerful tool for career analysis. It allows users to slice, filter, and drill through data to make informed decisions about their career paths.
+* 🚀 Advanced Dashboard Design (Single-Page UX & Optimization)
+* ⚙️ Complex Power Query Transformations
+* ⭐ Star Schema Data Modeling Principles
+* 🧠 Explicit DAX Measures (e.g., 'CALCULATE', context modifiers)
+* 🔄 Dynamic visualizations (driven by Parameters/Slicers)
+* 🔬 Field & Numeric Parameter Implementation for "what-if" analysis
+* 🌍 Enhanced Geospatial Insights 
+* 💳 Advanced Card Visualizations 
+* 🔪 Optimized Slicers 
+* 🕸️ Advanced Cross-Filtering Techniques
+* ⚡ Report Performance Considerations
+[**View Full project 2 Details (README)**](/Data_Jobs_v2/README.md)
+
+
+### About This Portfolio 
+
+Each dashboard linked above has its own detailed `README.md` file within its respective project folder. These offer deeper insights ino the project objectives, data sources, specific Power Bi techniques employed, and a closer look at the dashboard build.
